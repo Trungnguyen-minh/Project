@@ -5,17 +5,51 @@
 
 import { Platform } from 'react-native';
 
+// ============ UNIFIED COLOR PALETTE ============
+// Earthy, warm tones for the entire app
+export const AppColors = {
+  // Primary Colors
+  primary: '#a67b47',        // Accent color
+  primaryLight: '#d8b892',   // Header color
+  primaryDark: '#3e3327',    // Dark text
+  
+  // Background Colors
+  bgMain: '#f7f0e3',         // Main background
+  bgPanel: '#f0e3cf',        // Panel/sidebar background
+  bgLight: '#faf8f4',        // Light background
+  bgWhite: '#ffffff',        // White
+  
+  // Text Colors
+  textPrimary: '#3e3327',    // Main text
+  textSecondary: '#666666',  // Secondary text
+  textLight: '#999999',      // Light text
+  
+  // Semantic Colors
+  success: '#4CAF50',
+  error: '#ff4d4f',
+  warning: '#ffc069',
+  info: '#1890ff',
+  
+  // Border & Divider
+  borderColor: '#e8e4dc',
+  dividerColor: '#ddd',
+  
+  // Overlay
+  overlay: '#00000055',
+  overlay80: '#00000080',
+};
+
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: AppColors.textPrimary,
+    background: AppColors.bgMain,
+    tint: AppColors.primary,
+    icon: AppColors.textSecondary,
+    tabIconDefault: AppColors.textSecondary,
+    tabIconSelected: AppColors.primary,
   },
   dark: {
     text: '#ECEDEE',
